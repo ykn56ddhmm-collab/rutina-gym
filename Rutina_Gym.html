@@ -1,7 +1,7 @@
 <!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f4f8ff"><title>Serie · Gym de Roberto</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f8ff;color:#132943;font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:540px;margin:auto;padding:18px 16px calc(32px + env(safe-area-inset-bottom))}header,.row,.tools{display:flex;align-items:center;justify-content:space-between;gap:8px}header{margin-bottom:18px}header strong{font-size:21px;letter-spacing:-1px}.mark{display:inline-grid;place-items:center;background:#113b77;color:#b9e1ff;border-radius:10px;width:33px;height:33px;margin-right:7px}.hero{background:#113b77;color:white;padding:23px;border-radius:23px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;pointer-events:none;right:-22px;top:-35px;width:125px;height:125px;border:14px double #5181bd;border-radius:100%}.hero h1{font-size:43px;letter-spacing:-2.7px;line-height:1.1;margin:3px 0 14px}.micro{font-size:12px;font-weight:750;letter-spacing:1.1px;text-transform:uppercase}.hero .micro{color:#b9e1ff}.hero small{color:#e5efff}button,select,input{font:inherit;color:inherit}button,summary,select{cursor:pointer}button{border:0;background:#e3edfb;border-radius:12px;font-weight:650;padding:10px 13px;min-height:44px}button:active{transform:translateY(1px)}button:disabled{opacity:.45;cursor:default}button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #176ac0;outline-offset:2px}.primary{background:#b9e1ff;width:100%;margin-top:12px;min-height:51px;color:#132943}.days{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:12px 0}.days button{background:#ffffff;padding:9px 2px;font-size:12px}.days b{display:block;font-size:15px}.days .sel{background:#175ac0;color:white}.card,details{margin-top:12px;background:#ffffff;border:1px solid #d4e1f3;border-radius:18px;padding:16px}.card h2{margin:4px 0 2px;letter-spacing:-1px;line-height:1.14;font-size:27px}.muted,small{color:#485e79}.muted{font-size:14px}.bar{height:6px;border-radius:8px;background:#365f94;margin-top:15px;overflow:hidden}.bar i{display:block;background:#b9e1ff;height:100%}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:12px}label{font-size:13px;font-weight:650}input,select{background:white;border:1px solid #b6cbe3;border-radius:10px;width:100%;min-height:46px;font-size:18px;padding:7px}input[type=checkbox]{width:19px;min-height:0;height:19px;vertical-align:middle;accent-color:#195fca}.check{display:block;margin-top:10px}.tools{margin-top:9px;justify-content:flex-start;flex-wrap:wrap}.timer{background:#e3f0ff}.digits{font-size:38px;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-2px}.timer button{background:#ffffff}.timer select{width:auto;font-size:14px;min-height:44px}.time{font-variant-numeric:tabular-nums}.line{padding:9px 0;border-bottom:1px solid #dbe6f3}.line:last-child{border:0}summary{font-weight:700}p{margin:7px 0}.hint{background:#eaf3ff;border-radius:10px;padding:9px;font-size:14px}.log{display:block;width:100%;text-align:left;background:transparent;border-bottom:1px solid #ddd;border-radius:0}.current{background:#eaf3ff}.plain{background:transparent;text-decoration:underline;font-size:14px}.chips{display:flex;flex-wrap:wrap;gap:4px;margin:10px 0}.chips button{font-size:13px}.done{background:#d9eaff}.warning{background:#e3f0ff;padding:12px}#notice{color:#224e7c;font-size:14px}footer{text-align:center;font-size:12px;color:#496481;margin-top:20px}[hidden]{display:none!important}
-.primary{background:#155bc1;color:white}.grid{grid-template-columns:1fr 1fr}.grid>label:first-child{grid-column:1/-1}.slide{display:block;background:#eff6ff;border:1px solid #d5e4f7;border-radius:12px;padding:9px 12px}.slide output{float:right;font-size:19px;color:#1255ab;font-variant-numeric:tabular-nums}.slide input{display:block;width:100%;height:44px;padding:0;margin:0;accent-color:#175ac0}.slide small{font-weight:400}.demo{color:#145a91;text-decoration:underline;text-underline-offset:3px}.technique{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;margin:4px 8px 4px 0;border-radius:12px;background:#e3edfb;color:#134e91;font-size:14px;font-weight:650;text-decoration:none}.technique:focus-visible{outline:2px solid #155bc1}.modes{display:flex;align-items:center;gap:12px;margin:12px 0}.line button{margin-top:6px;font-size:13px;padding:7px 12px}.line .row small{white-space:nowrap}.stage{display:block;padding:8px 12px;border-radius:10px;margin:10px 0}.stFirst{background:#dbeafe;color:#174a87}.stMid{background:#d7f3ef;color:#10554d}.stLast{background:#efe2ff;color:#633b86}.resting{background:#10386c}.resting main{max-width:none;padding:0}.resting header,.resting footer{display:none}.restScreen{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;background:#10386c;color:white;padding:22px}.restScreen[data-phase="near"]{background:#12595f}.restScreen[data-phase="final"]{background:#613782}.restScreen h1{font-size:clamp(64px,21vw,132px);line-height:1;margin:10px 0;font-variant-numeric:tabular-nums}.restScreen .micro,.restScreen .plain{color:white}.restScreen .primary{width:min(300px,90%)}.restScreen .tools button{color:#143454}.resting #warn:not([hidden]){position:fixed;z-index:2}.grid{display:grid;grid-template-columns:1fr 1fr}.grid input{width:100%}</style><main><header><strong><span class="mark" aria-hidden="true">≋</span>Serie</strong><button id="sound"></button></header><div id="warn" hidden class="warning">No se pudo verificar el guardado. Exporta tu historial antes de cerrar.</div><input hidden id="restoreFile" type="file" accept=".json,application/json"><div id="app"></div><div id="notice" role="status"></div><footer>Roberto · Rutina de hipertrofia</footer></main>
+.primary{background:#155bc1;color:white}.grid{grid-template-columns:1fr 1fr}.grid>label:first-child{grid-column:1/-1}.slide{display:block;background:#eff6ff;border:1px solid #d5e4f7;border-radius:12px;padding:9px 12px}.slide output{float:right;font-size:19px;color:#1255ab;font-variant-numeric:tabular-nums}.slide input{display:block;width:100%;height:44px;padding:0;margin:0;accent-color:#175ac0}.slide small{font-weight:400}.demo{color:#145a91;text-decoration:underline;text-underline-offset:3px}.technique{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;margin:4px 8px 4px 0;border-radius:12px;background:#e3edfb;color:#134e91;font-size:14px;font-weight:650;text-decoration:none}.technique:focus-visible{outline:2px solid #155bc1}.modes{display:flex;align-items:center;gap:12px;margin:12px 0}.line button{margin-top:6px;font-size:13px;padding:7px 12px}.line .row small{white-space:nowrap}.stage{display:block;padding:8px 12px;border-radius:10px;margin:10px 0}.stFirst{background:#dbeafe;color:#174a87}.stMid{background:#d7f3ef;color:#10554d}.stLast{background:#efe2ff;color:#633b86}.resting{background:#10386c}.resting main{max-width:none;padding:0}.resting header,.resting footer{display:none}.restScreen{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;background:#10386c;color:white;padding:22px}.restScreen[data-phase="near"]{background:#12595f}.restScreen[data-phase="final"]{background:#613782}.restScreen h1{font-size:clamp(64px,21vw,132px);line-height:1;margin:10px 0;font-variant-numeric:tabular-nums}.restScreen .micro,.restScreen .plain{color:white}.restScreen .primary{width:min(300px,90%)}.restScreen .tools button{color:#143454}.resting #warn:not([hidden]){position:fixed;z-index:2}.grid{display:grid;grid-template-columns:1fr 1fr}.grid input{width:100%}dialog{max-width:min(90vw,390px);border:1px solid #a5d6bf;border-radius:20px;padding:24px;color:#11382b}dialog::backdrop{background:#102c37aa}dialog h2{color:#13724b}dialog strong{font-size:24px}dialog .primary{background:#16734a}fieldset{border:1px solid #cbdcec;border-radius:12px;margin:10px 0;padding:12px}legend{font-weight:700}</style><main><header><strong><span class="mark" aria-hidden="true">≋</span>Serie</strong><button id="sound"></button></header><div id="warn" hidden class="warning">No se pudo verificar el guardado. Exporta tu historial antes de cerrar.</div><input hidden id="restoreFile" type="file" accept=".json,application/json"><div id="app"></div><div id="notice" role="status"></div><footer>Roberto · Rutina de hipertrofia</footer></main>
 <script>
 'use strict';
 const plan=[[["Press de banca*", "Pectoral", 3], ["Jalón al pecho*", "Dorsal ancho", 3], ["Remo en máquina*", "Espalda", 3], ["Press militar*", "Deltoides", 2], ["Aperturas en polea", "Pectoral", 2], ["Elevaciones laterales", "Deltoides medio", 2], ["Curl de bíceps", "Bíceps", 3], ["Extensión de tríceps en polea", "Tríceps", 3]], [["Sentadilla*", "Cuádriceps y glúteos", 3], ["Peso muerto rumano*", "Isquiotibiales y glúteos", 3], ["Extensión de rodilla en máquina", "Cuádriceps", 2], ["Curl femoral", "Isquiotibiales", 2], ["Elevación de talones de pie", "Tríceps sural", 3], ["Crunch abdominal", "Abdomen", 3]], [["Press inclinado con mancuernas*", "Pectoral", 3], ["Remo en polea*", "Espalda", 3], ["Jalón al pecho*", "Dorsal ancho", 3], ["Aperturas en máquina", "Pectoral", 2], ["Elevaciones laterales", "Deltoides medio", 2], ["Aperturas inversas", "Deltoides posterior", 2], ["Curl de bíceps", "Bíceps", 3], ["Extensión de tríceps sobre la cabeza", "Tríceps", 3]], [["Prensa de piernas*", "Cuádriceps y glúteos", 3], ["Peso muerto rumano*", "Isquiotibiales y glúteos", 2], ["Hip thrust (empuje de cadera)*", "Glúteos", 3], ["Extensión de rodilla en máquina", "Cuádriceps", 2], ["Curl femoral", "Isquiotibiales", 3], ["Elevación de talones sentado", "Tríceps sural", 3], ["Crunch abdominal", "Abdomen", 3]]], days=['Lunes','Martes','Jueves','Viernes'], names=['Torso A','Pierna A','Torso B','Pierna B'],key='serie.roberto.v1',$=id=>document.getElementById(id);
@@ -148,8 +148,9 @@ function fatigueSignal(history, latest) {
     const sets = trio.map(h => h.sets[i]);
     if (trio.some(h => h.light?.[i]) || sets.some(ss => ss.length !== normal ||
         ss.some(x => !x || !x.ok || x.kg == null || x.rir == null))) return [];
-    if (sets.some(ss => ss.some((x,j) => x.kg !== sets[0][j].kg))) return [];
-    const sum = (ss, field) => ss.reduce((n,x) => n + x[field],0);
+    const sides=loadMode(name)==='sides';
+    if (sets.some(ss=>ss.some((x,j)=>x.kg!==sets[0][j].kg || (sides && (!x.right || x.right.kg!==sets[0][j].right?.kg))))) return [];
+    const sum = (ss, field) => ss.reduce((n,x) => n + x[field]+(sides?x.right[field]:0),0);
     const declines = sets.slice(1).every((ss,k) =>
       sum(ss,'reps') < sum(sets[k],'reps') && sum(ss,'rir') <= sum(sets[k],'rir'));
     return declines ? [variants[name][0].replace(/\*$/,'')] : [];
@@ -175,6 +176,45 @@ function previous(a,i){
 }
 function readyToIncrease(sets){
   return sets?.length && sets.every(x=>x && x.kg>0 && x.kg===sets[0].kg && x.ok && x.reps>=12 && x.rir>=2);
+}
+function loadMode(name){
+  if(name==='Extensión de tríceps en polea')return 'sides';
+  if(['Elevaciones laterales','Press inclinado con mancuernas*'].includes(name))return 'pair';
+  if(['Aperturas en polea','Aperturas inversas'].includes(name))return 'cables';
+  return 'single';
+}
+function loadLabel(mode){
+  return {pair:'Peso total de ambas mancuernas (kg)',cables:'Peso total de ambas poleas (kg)',sides:'Carga del brazo (kg)',single:'Carga (kg)'}[mode];
+}
+function progression(a,i,prev){
+  if(!prev||a.light?.[i])return null;
+  const mode=loadMode(plan[a.day][i][0]), sides=mode==='sides';
+  if(sides && prev.some(x=>!x?.right))return null;
+  const proposal={};
+  for(const key of sides?['kg','kgR']:['kg']){
+    const sets=key==='kgR'?prev.map(x=>x.right):prev;
+    if(readyToIncrease(sets)){
+      const base=sets[0].kg, unit=['pair','cables'].includes(mode)?1:0.5;
+      proposal[key]=Number((base+Math.max(unit,Math.round(base*.05/unit)*unit)).toFixed(3));
+    }
+  }
+  return Object.keys(proposal).length?proposal:null;
+}
+function setText(x){return (x.kg??'—')+' kg × '+x.reps+' · RIR '+(x.rir??'—')}
+function resultText(x,name){
+  if(x.right)return 'Izq. '+setText(x)+' / Der. '+setText(x.right);
+  return setText(x)+(loadMode(name)==='sides'?' (registro anterior sin lado)':'');
+}
+function sideFields(suffix,label,weight,dr){
+  return '<div class="grid"><label>'+label+'<input inputmode="decimal" id="kg'+suffix+'" value="'+esc(weight)+'"></label>'+
+    numberBox('reps'+suffix,'Repeticiones',dr['reps'+suffix]??'',999)+numberBox('rir'+suffix,'RIR',dr['rir'+suffix]??'',10)+'</div>';
+}
+function readSet(suffix,requiredKg){
+  const value=id=>$(id+suffix).value.trim().replace(',','.');
+  const kg=value('kg'),reps=value('reps'),rir=value('rir');
+  if((requiredKg&&!kg)||(kg&&!/^\d+(?:\.\d+)?$/.test(kg))||(kg&&!Number.isFinite(+kg))||
+    !/^\d+$/.test(reps)||+reps<1||+reps>999||!/^\d+$/.test(rir)||+rir>10)return null;
+  return {kg:kg===''?null:+kg,reps:+reps,rir:+rir,ok:$('ok').checked};
 }
 function numberBox(id,title,value,max){
   return '<label>'+title+'<input id="'+id+'" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="'+String(max).length+'" value="'+esc(value)+'"></label>';
@@ -255,21 +295,38 @@ if(a&&db.onHome){
 else{let i=a.idx,e=p[i],ss=a.sets[i],j=ss.findIndex(x=>!x),dr=a.draft[i]||{},prev=previous(a,i),last=ss.filter(Boolean).at(-1)||prev?.filter(Boolean).at(-1),r=a.rest,light=Boolean(a.light?.[i]),legacy=a.version!==2;
 h+=act('home','← Volver al inicio','plain');
 h+='<section class="card"><span class="micro">Ejercicio '+(i+1)+' de '+p.length+'</span><h2>'+(legacy?esc(e[0]):exerciseLink(e[0]))+'</h2><p class="muted">'+e[1]+' · '+ss.length+' × 8–12 · '+(light?'Descarga · 3–4':'2–3')+' RIR</p>'+exerciseLink(e[0],true)+(legacy?'<p>Sesión iniciada con la plantilla anterior.</p>':ss.some(Boolean)?'<small>Objetivo fijado para las series de hoy.</small>':db.lightUntil>Date.now()?'':modeControl('single:'+i,light,'del ejercicio'));
-const increase=!light && readyToIncrease(prev), step=db.steps?.[e[0]];
-const reference=prev?.[j]?.kg??prev?.find(x=>x?.kg!=null)?.kg;
-const proposed=increase&&step?Number((prev[0].kg+step).toFixed(3)):reference;
-const weight=dr.kg??(j>0&&ss[j-1]?.kg!=null&&ss[j-1].kg!==prev?.[j-1]?.kg?ss[j-1].kg:proposed)??last?.kg??'';
-if(prev&&!light)h+='<p class="hint">'+(increase?(step?'Objetivo cumplido · carga sugerida '+proposed+' kg.':'Objetivo cumplido · elige el siguiente peso disponible.'):'Última sesión de '+days[d].toLowerCase()+': '+prev.filter(Boolean).map(x=>(x.kg??'—')+' kg × '+x.reps).join(' / '))+'</p>';
-h+='<div class="chips">'+ss.map((x,k)=>x?act('edit:'+k,'✓ '+(k+1)+' · '+x.reps+' reps','done'):'<small>○ '+(k+1)+'</small>').join(' ')+'</div>';
+const mode=legacy?'single':loadMode(e[0]), sides=mode==='sides';
+const rec=progression(a,i,prev),decision=a.progress?.[i];
+const fields=sides?['kg','kgR']:['kg'];
+const weights={};
+for(const field of fields){
+  const side=x=>sides?(x?.right?(field==='kgR'?x.right:x):null):x;
+  const earlier=ss.slice(0,j<0?ss.length:j).filter(Boolean).at(-1);
+  const ref=side(prev?.[j])?.kg??side(prev?.find(Boolean))?.kg;
+  weights[field]=dr[field]??(decision==='accepted'&&!light?(side(earlier)?.kg??rec?.[field]??ref):ref)??side(earlier)?.kg??'';
+  if(j>0&&side(earlier)?.kg!=null&&side(earlier).kg!==side(prev?.[j-1])?.kg&&dr[field]==null)weights[field]=side(earlier).kg;
+}
+if(prev&&!light)h+='<p class="hint">Último '+days[d].toLowerCase()+' · '+prev.filter(Boolean).map(x=>resultText(x,e[0])).join(' / ')+'</p>';
+if(rec&&!decision&&j===0&&!ss.some(Boolean)){
+ const detail=Object.entries(rec).map(([key,n])=>(sides?(key==='kg'?'Izquierdo: ':'Derecho: '):'')+n+' kg'+(['pair','cables'].includes(mode)?' totales':'')).join(' · ');
+ h+='<dialog id="progressDialog" aria-labelledby="progressTitle"><h2 id="progressTitle">Progresión sugerida</h2><p>'+esc(variants[e[0]][0])+'</p><strong>'+detail+'</strong><p>Completaste todas las series con al menos 12 repeticiones, técnica estable y 2 RIR o más. Puedes ajustar el peso al material disponible.</p>'+act('acceptLoad','Aceptar','primary')+act('keepLoad','Mantener carga','plain')+'</dialog>';
+}
+h+='<div class="chips">'+ss.map((x,k)=>x?act('edit:'+k,'✓ '+(k+1)+' · '+(x.right?x.reps+'/'+x.right.reps:x.reps)+' reps','done'):'<small>○ '+(k+1)+'</small>').join(' ')+'</div>';
 if(j>=0){
  const stage=j===ss.length-1?'Última serie':j===0?'Primera serie':'Serie intermedia';
- h+='<b class="stage st'+(j===ss.length-1?'Last':j===0?'First':'Mid')+'">'+stage+' · '+(j+1)+'/'+ss.length+'</b><div class="grid"><label>Carga (kg)<input inputmode="decimal" id="kg" value="'+esc(weight)+'"></label>'+numberBox('reps','Repeticiones',dr.reps??'',999)+numberBox('rir','RIR',dr.rir??'',10)+'</div><label class="check"><input type="checkbox" id="ok" '+(dr.ok?'checked':'')+'> Técnica estable</label>'+act('record','✓ Registrar serie','primary');
- h+='<details><summary>Ajustes del ejercicio</summary><label>Incremento disponible (kg)<input id="step" inputmode="decimal" placeholder="Ej. 2,5" value="'+esc(step??'')+'"></label><label>Descanso <select id="duration">'+[90,120,150,180].map(n=>'<option value="'+n+'" '+(restLength(a)===n?'selected':'')+'>'+fmt(n)+'</option>').join('')+'</select></label></details>';
+ h+='<b class="stage st'+(j===ss.length-1?'Last':j===0?'First':'Mid')+'">'+stage+' · '+(j+1)+'/'+ss.length+'</b>';
+ if(sides)h+='<fieldset><legend>Brazo izquierdo</legend>'+sideFields('',loadLabel(mode),weights.kg,dr)+'</fieldset><fieldset><legend>Brazo derecho</legend>'+sideFields('R',loadLabel(mode),weights.kgR,dr)+'</fieldset>';
+ else h+=sideFields('',loadLabel(mode),weights.kg,dr);
+ if(mode==='pair')h+='<small>Ejemplo: dos mancuernas de 5 kg se registran como 10 kg.</small>';
+ h+='<label class="check"><input type="checkbox" id="ok" '+(dr.ok?'checked':'')+'> Técnica estable'+(sides?' en ambos brazos':'')+'</label>'+act('record','✓ Registrar serie','primary');
+ h+='<details><summary>Ajustes del ejercicio</summary><label>Descanso <select id="duration">'+[90,120,150,180].map(n=>'<option value="'+n+'" '+(restLength(a)===n?'selected':'')+'>'+fmt(n)+'</option>').join('')+'</select></label></details>';
 }
 else h+='<p>✓ Ejercicio completado</p>';
 h+='<div class="row">'+(i?act('go:'+(i-1),'← Anterior','plain'):'<span></span>')+(i+1<p.length?act('go:'+(i+1),'Siguiente →','plain'):'')+'</div>'+act('finish','Finalizar sesión','plain')+'</section><details><summary>Ver ejercicios ('+p.length+')</summary>'+p.map((v,k)=>act('go:'+k,esc(legacy?v[0]:variants[v[0]][0])+' · '+a.sets[k].filter(Boolean).length+'/'+a.sets[k].length,'log '+(i===k?'current':''))).join('')+'</details>'}
-h+='<details><summary>Historial ('+db.history.length+')</summary>'+ (db.history.length?db.history.map(h=>'<details><summary>'+new Date(h.start).toLocaleDateString('es-CL')+' · '+names[h.day]+' · '+rows(h).length+' series</summary><small>Duración '+fmt((h.finish-h.start)/1000)+'</small>'+h.sets.map((ss,i)=>ss.some(Boolean)?'<div class="line"><b>'+esc(h.version===2?variants[plan[h.day][i][0]][0]:plan[h.day][i][0])+(h.light?.[i]?' · Descarga':'')+'</b><br>'+ss.filter(Boolean).map(x=>(x.kg??'—')+' kg × '+x.reps+' · RIR '+(x.rir??'—')).join('<br>')+'</div>':'').join('')+'</details>').join(''):'<p class="muted">Aquí aparecerán tus sesiones terminadas.</p>')+'<div class="tools">'+act('backup','Exportar historial')+act('restore','Importar copia')+'</div><p class="muted">Guardado en este navegador. Exporta una copia antes de mover el HTML, cambiar de teléfono o borrar los datos del navegador.</p></details>';
-$('app').innerHTML=h;tick()}
+h+='<details><summary>Historial ('+db.history.length+')</summary>'+ (db.history.length?db.history.map(h=>'<details><summary>'+new Date(h.start).toLocaleDateString('es-CL')+' · '+names[h.day]+' · '+rows(h).length+' series</summary><small>Duración '+fmt((h.finish-h.start)/1000)+'</small>'+h.sets.map((ss,i)=>ss.some(Boolean)?'<div class="line"><b>'+esc(h.version===2?variants[plan[h.day][i][0]][0]:plan[h.day][i][0])+(h.light?.[i]?' · Descarga':'')+'</b><br>'+ss.filter(Boolean).map(x=>resultText(x,plan[h.day][i][0])).join('<br>')+'</div>':'').join('')+'</details>').join(''):'<p class="muted">Aquí aparecerán tus sesiones terminadas.</p>')+'<div class="tools">'+act('backup','Exportar historial')+act('restore','Importar copia')+'</div><p class="muted">Guardado en este navegador. Exporta una copia antes de mover el HTML, cambiar de teléfono o borrar los datos del navegador.</p></details>';
+$('app').innerHTML=h;
+ const dialog=$('progressDialog');if(dialog){dialog.showModal();dialog.oncancel=ev=>{ev.preventDefault();dialog.querySelector('[data-c="keepLoad"]').click()}}
+ tick()}
 function tick(){
   const a=db.active;if(!a)return;
   if($('clock'))$('clock').textContent=fmt((Date.now()-a.start)/1000);
@@ -279,25 +336,38 @@ function tick(){
   if($('rt')){$('rt').textContent=fmt(n);$('rt').parentNode.dataset.phase=n<=10?'final':n<=30?'near':'normal'}
 }
 $('sound').onclick=()=>{soundInit();db.sound=!db.sound;if(db.sound){if(db.active?.rest?.end)scheduleAudio((db.active.rest.end-Date.now())/1000);else beep()}else stopAudio();save();render()};
-function draft(){let a=db.active;if(a&&$('reps'))a.draft[a.idx]={kg:$('kg').value,reps:$('reps').value,rir:$('rir').value,ok:$('ok').checked};save()}
-document.addEventListener('input',e=>{if(['reps','rir','kg','ok'].includes(e.target.id))draft()});
-document.addEventListener('change',e=>{if(e.target.id==='step'){
- const value=e.target.value.trim().replace(',','.'), a=db.active;
- if(!a)return;
- if(value!==''&&(!Number.isFinite(+value)||+value<=0)){alert('Ingresa un incremento positivo en kg.');return}
- db.steps??={};db.steps[plan[a.day][a.idx][0]]=+value;save();render();
-}if(e.target.id==='duration'){db.active.base=Number(e.target.value);save();tick()}});
-document.addEventListener('click',ev=>{let btn=ev.target.closest('[data-c]');if(!btn)return;soundInit();$('notice').textContent='';let [c,k]=btn.dataset.c.split(':'),a=db.active;if(c==='home'||c==='resume'){
+function draft(){
+ const a=db.active;if(!a||!$('reps'))return;
+ const dr=a.draft[a.idx]={ok:$('ok').checked};
+ for(const id of ['kg','reps','rir','kgR','repsR','rirR'])if($(id))dr[id]=$(id).value;
+ save();
+}
+document.addEventListener('input',e=>{if(['kg','reps','rir','kgR','repsR','rirR','ok'].includes(e.target.id))draft()});
+document.addEventListener('change',e=>{if(e.target.id==='duration'){db.active.base=Number(e.target.value);save();tick()}});
+document.addEventListener('click',ev=>{let btn=ev.target.closest('[data-c]');if(!btn)return;soundInit();$('notice').textContent='';let [c,k]=btn.dataset.c.split(':'),a=db.active;if(c==='acceptLoad'||c==='keepLoad'){
+ if(!a||!$('progressDialog'))return;
+ a.progress??={};a.progress[a.idx]=c==='acceptLoad'?'accepted':'keep';
+ if(c==='acceptLoad'&&a.draft[a.idx]){delete a.draft[a.idx].kg;delete a.draft[a.idx].kgR}
+ save();render();return;
+}if(c==='home'||c==='resume'){
   db.onHome=Boolean(a&&c==='home');
   delete db.finishedSeries;
   save();render();window.scrollTo(0,0);return;
-}if(c==='week'||c==='single'){changeMode(c,k===undefined?0:+k);return}if(c==='backup'){exportHistory();return}if(c==='restore'){$('restoreFile').click();return}if(c==='day'){db.day=+k}else if(c==='start'){start();return}else if(!a)return;else if(c==='go'){a.idx=+k;a.base=null}else if(c==='record'){const read=id=>$(id).value.trim().replace(',','.'),kg=read('kg'),rr=read('rir'),v=Number(read('reps'));if(!/^\d+$/.test(rr)||Number(rr)>10||!/^\d+$/.test(read('reps'))||!Number.isInteger(v)||v<=0||v>999||kg&&(!Number.isFinite(+kg)||+kg<0)||rr&&(!Number.isInteger(+rr)||+rr<0||+rr>99)){alert('Ingresa las repeticiones realizadas y revisa los valores de carga y RIR.');return}let ss=a.sets[a.idx],j=ss.findIndex(x=>!x);if(j<0)return;ss[j]={kg:kg===''?null:+kg,reps:v,rir:rr===''?null:+rr,ok:$('ok').checked};a.draft[a.idx]={};if(a.sets.every(g=>g.every(Boolean))){finishSession(a);return}const seconds=restLength(a);a.rest={end:Date.now()+seconds*1000};scheduleAudio(seconds);window.scrollTo(0,0)}
-else if(c==='edit'){let ss=a.sets[a.idx],x=ss[+k];if(!confirm('¿Volver a registrar la serie '+(+k+1)+'?'))return;ss[+k]=null;a.draft[a.idx]={kg:x.kg??'',reps:x.reps,rir:x.rir??'',ok:x.ok}}
+}if(c==='week'||c==='single'){changeMode(c,k===undefined?0:+k);return}if(c==='backup'){exportHistory();return}if(c==='restore'){$('restoreFile').click();return}if(c==='day'){db.day=+k}else if(c==='start'){start();return}else if(!a)return;else if(c==='go'){a.idx=+k;a.base=null}else if(c==='record'){const sides=!!$('kgR'),entry=readSet('',sides),right=sides?readSet('R',true):null;
+ if(!entry||(sides&&!right)){alert(sides?'Completa la carga, las repeticiones y el RIR de ambos brazos.':'Revisa la carga, las repeticiones y el RIR.');return}
+ const ss=a.sets[a.idx],j=ss.findIndex(x=>!x);if(j<0)return;
+ if(right)entry.right=right;
+ ss[j]=entry;a.draft[a.idx]={};if(a.sets.every(g=>g.every(Boolean))){finishSession(a);return}const seconds=restLength(a);a.rest={end:Date.now()+seconds*1000};scheduleAudio(seconds);window.scrollTo(0,0)}
+else if(c==='edit'){let ss=a.sets[a.idx],x=ss[+k];if(!confirm('¿Volver a registrar la serie '+(+k+1)+'?'))return;ss[+k]=null;a.draft[a.idx]={kg:x.kg??'',reps:x.reps,rir:x.rir??'',ok:x.ok,...(x.right?{kgR:x.right.kg,repsR:x.right.reps,rirR:x.right.rir}:{})}}
 else if(c==='timer'){if(a.rest.end){a.rest={left:Math.max(1,Math.ceil((a.rest.end-Date.now())/1000))};stopAudio()}else{scheduleAudio(a.rest.left);a.rest={end:Date.now()+a.rest.left*1000}}}
 else if(c==='plus'){if(a.rest.end){a.rest.end+=15000;scheduleAudio((a.rest.end-Date.now())/1000)}else a.rest.left+=15}
 else if(c==='skip'){leaveRest(a,false);return}else if(c==='finish'){if(!confirm('¿Finalizar con '+rows(a).length+' series registradas?'))return;finishSession(a);return}save();render()});
 function exportHistory(){let file=new Blob([JSON.stringify({format:'serie.history.1',history:db.history},null,2)],{type:'application/json'});let url=URL.createObjectURL(file),link=document.createElement('a');link.href=url;link.download='Serie-historial-'+new Date().toISOString().slice(0,10)+'.json';document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),15000)}
-function checkedHistory(data){if(data?.format!=='serie.history.1'||!Array.isArray(data.history))throw Error();return data.history.map(h=>{if(!h||!Number.isInteger(h.day)||!plan[h.day]||!Number.isSafeInteger(h.start)||!Number.isSafeInteger(h.finish)||h.finish<h.start||!Array.isArray(h.sets)||h.sets.length!==plan[h.day].length)throw Error();if(h.version!==undefined && h.version!==2)throw Error();if(h.version===2&&(!Array.isArray(h.light)||h.light.length!==h.sets.length||h.light.some(v=>typeof v!=='boolean')))throw Error();let sets=h.sets.map((ss,i)=>{if(!Array.isArray(ss)||ss.length!==plan[h.day][i][2]-Number(h.light?.[i]===true&&h.version===2))throw Error();return ss.map(x=>{if(x===null)return null;if(!x||!Number.isInteger(x.reps)||x.reps<1||x.reps>999||!(x.kg===null||Number.isFinite(x.kg)&&x.kg>=0)||!(x.rir===null||Number.isInteger(x.rir)&&x.rir>=0&&x.rir<=99)||typeof x.ok!=='boolean')throw Error();return {reps:x.reps,kg:x.kg,rir:x.rir,ok:x.ok}})});return {day:h.day,start:h.start,finish:h.finish,sets,...(h.version===2?{version:2,light:h.light}:{})}})}
+function checkedHistory(data){if(data?.format!=='serie.history.1'||!Array.isArray(data.history))throw Error();return data.history.map(h=>{if(!h||!Number.isInteger(h.day)||!plan[h.day]||!Number.isSafeInteger(h.start)||!Number.isSafeInteger(h.finish)||h.finish<h.start||!Array.isArray(h.sets)||h.sets.length!==plan[h.day].length)throw Error();if(h.version!==undefined && h.version!==2)throw Error();if(h.version===2&&(!Array.isArray(h.light)||h.light.length!==h.sets.length||h.light.some(v=>typeof v!=='boolean')))throw Error();let sets=h.sets.map((ss,i)=>{if(!Array.isArray(ss)||ss.length!==plan[h.day][i][2]-Number(h.light?.[i]===true&&h.version===2))throw Error();return ss.map(x=>{if(x===null)return null;if(!x||!Number.isInteger(x.reps)||x.reps<1||x.reps>999||!(x.kg===null||Number.isFinite(x.kg)&&x.kg>=0)||!(x.rir===null||Number.isInteger(x.rir)&&x.rir>=0&&x.rir<=99)||typeof x.ok!=='boolean')throw Error();let clean={reps:x.reps,kg:x.kg,rir:x.rir,ok:x.ok};
+ if(x.right!==undefined){const r=x.right;
+ if(loadMode(plan[h.day][i][0])!=='sides'||!r||!Number.isFinite(r.kg)||r.kg<0||!Number.isInteger(r.reps)||r.reps<1||r.reps>999||!Number.isInteger(r.rir)||r.rir<0||r.rir>10||typeof r.ok!=='boolean')throw Error();
+ clean.right={kg:r.kg,reps:r.reps,rir:r.rir,ok:r.ok}}
+ return clean})});return {day:h.day,start:h.start,finish:h.finish,sets,...(h.version===2?{version:2,light:h.light}:{})}})}
 $('restoreFile').onchange=async function(){try{if(!this.files.length)return;let imported=checkedHistory(JSON.parse(await this.files[0].text()));let byDate=new Map(db.history.map(h=>[h.start,h]));let before=byDate.size;for(let h of imported)if(!byDate.has(h.start))byDate.set(h.start,h);db.history=[...byDate.values()].sort((a,b)=>b.start-a.start);save();render();$('notice').textContent=(byDate.size-before)+' sesiones añadidas.'}catch{$('notice').textContent='Copia no válida. Selecciona un historial exportado desde Serie.'}finally{this.value=''}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});save();render();setInterval(tick,250)
 </script></html>
